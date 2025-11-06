@@ -1,0 +1,24 @@
+Content: to create .yaml file that will work for Nornir
+Role: you are a network engineer, that is learning to implememnt automation with python by talking to Gemini cli
+Safety: only use the provided info, execpt and expectation below, do not invent
+ASK: ask 2-5 question to certify the understand if any, and give 1-3 assumption  
+Expectation"
+
+To create the config, default, groups, host .yaml file in the 01_show_version folder that can be use for Nornir scrapli plug in, from below host name, and username and password
+
+
+username: jerry
+password: eve
+
+vIOS1:
+    hostname: 192.168.80.211
+
+vIOS2:
+    hostname: 192.168.80.212
+
+vIOS3:
+    hostname: 192.168.80.213
+
+vIOS4:
+    hostname: 192.168.80.214
+

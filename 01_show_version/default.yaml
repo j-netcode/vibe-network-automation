@@ -1,0 +1,9 @@
+platform: ios
+username: jerry
+password: eve
+connection_options:
+  scrapli:
+    extras:
+      transport: telnet
+      port: 23
+      auth_secondary: eve

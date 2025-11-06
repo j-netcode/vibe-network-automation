@@ -1,0 +1,10 @@
+
+---
+vIOS1:
+  hostname: 192.168.80.211
+vIOS2:
+  hostname: 192.168.80.212
+vIOS3:
+  hostname: 192.168.80.213
+vIOS4:
+  hostname: 192.168.80.214

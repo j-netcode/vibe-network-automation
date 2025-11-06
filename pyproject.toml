@@ -4,4 +4,11 @@ version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.13"
-dependencies = []
+dependencies = [
+    "nornir>=3.5.0",
+    "nornir-scrapli>=2025.1.30",
+    "nornir-utils>=0.2.0",
+    "rich>=14.2.0",
+    "scrapli-community>=2025.1.30",
+    "tqdm>=4.67.1",
+]
